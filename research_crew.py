@@ -11,11 +11,11 @@ def run_research(topic: str, groq_api_key: str) -> str:
     os.environ["GROQ_API_KEY"] = groq_api_key
 
     llm = LLM(
-    model="openai/gpt-oss-120b",
+    model="openai/openai/gpt-oss-120b",
     base_url="https://api.groq.com/openai/v1",
     api_key=groq_api_key,
     temperature=0.2,
-    )
+)
 
     researcher = Agent(
         role="Web Research Analyst",

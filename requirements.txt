@@ -1,0 +1,4 @@
+# Python 3.11 recommended
+crewai>=1.0.0,<2.0.0
+ddgs>=9.0.0,<10.0.0
+streamlit>=1.40.0,<2.0.0

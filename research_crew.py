@@ -11,7 +11,7 @@ def run_research(topic: str, groq_api_key: str) -> str:
     os.environ["GROQ_API_KEY"] = groq_api_key
 
     llm = LLM(
-        model="groq/openai/gpt-oss-20b",
+        model="openai/gpt-oss-120b",
         api_key=groq_api_key,
         temperature=0.2,
     )
